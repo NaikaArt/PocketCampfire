@@ -12,6 +12,7 @@ function CharacterData(_key)
 		berries              : [],
 		genders              : "mf",
 		rarity               : undefined,
+		shiny_hue            : 120,
 
 		scene_mode_defs      : [],
 		raw_parsed           : undefined,
@@ -49,6 +50,7 @@ function LoadCharacterFolder(_key, _folder)
 		if(variable_struct_exists(_vars, "gender"))        _char.genders      = _vars.gender;
 		if(variable_struct_exists(_vars, "berries"))       _char.berries      = is_array(_vars.berries) ? _vars.berries : [_vars.berries];
 		if(variable_struct_exists(_vars, "rarity"))        _char.rarity       = real(_vars.rarity);
+		if(variable_struct_exists(_vars, "shiny hue"))     _char.shiny_hue    = real(_vars[$ "shiny hue"]);
 	}
 
 	if(variable_struct_exists(_parsed, "Scene Modes"))

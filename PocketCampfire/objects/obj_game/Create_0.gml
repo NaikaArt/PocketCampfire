@@ -111,7 +111,7 @@ for(var _i = 0; _i < array_length(global.characters); _i++)
 }
 
 
-// TEMPORARY - cry diagnostics
-var _cry = GetModdedCry("mew", MON_CRIES.NEUTRAL);
-show_debug_message("mew cry stream: " + string(_cry));
-show_debug_message("cry group gain: " + string(audio_group_get_gain(audio_sound_get_audio_group(snd_zoroark_default))));
+// TEMPORARY - shiny odds check
+var _hits = 0;
+for(var _t = 0; _t < 10000; _t++) { if(RollShiny("mew")) _hits++; }
+show_debug_message("mew shiny rolls: " + string(_hits) + " / 10000");
