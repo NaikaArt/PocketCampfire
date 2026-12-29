@@ -36,3 +36,7 @@ text_max_width = width - (2 * padding_x);
 
 text = "";
 
+can_close = false;
+timer = 10;
+
+global.game_state = GAME_STATE.LOCKED;
