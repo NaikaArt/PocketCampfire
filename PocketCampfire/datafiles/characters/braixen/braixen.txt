@@ -42,15 +42,6 @@ sex
 5
 [end mode]
 
-[mode]
-[name]
-Anal
-[prefix]
-anal
-[phases]
-5
-[end mode]
-
 [[Sprites:]]
 
 [spr camp]

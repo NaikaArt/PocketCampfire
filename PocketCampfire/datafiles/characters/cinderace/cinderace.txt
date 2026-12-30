@@ -45,6 +45,8 @@ sex
 [mode]
 [name]
 Anal
+[genders]
+f
 [prefix]
 anal
 [phases]

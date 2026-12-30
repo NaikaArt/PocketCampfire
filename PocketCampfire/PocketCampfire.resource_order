@@ -116,6 +116,7 @@
     {"name":"scr_get_affection_level_value","order":11,"path":"scripts/scr_get_affection_level_value/scr_get_affection_level_value.yy",},
     {"name":"scr_get_arousal_level","order":7,"path":"scripts/scr_get_arousal_level/scr_get_arousal_level.yy",},
     {"name":"scr_get_berries","order":8,"path":"scripts/scr_get_berries/scr_get_berries.yy",},
+    {"name":"scr_get_genders","order":15,"path":"scripts/scr_get_genders/scr_get_genders.yy",},
     {"name":"scr_get_intimate","order":3,"path":"scripts/scr_get_intimate/scr_get_intimate.yy",},
     {"name":"scr_get_item_description","order":1,"path":"scripts/scr_get_item_description/scr_get_item_description.yy",},
     {"name":"scr_get_item_rarity","order":5,"path":"scripts/scr_get_item_rarity/scr_get_item_rarity.yy",},

@@ -61,6 +61,7 @@ function LoadCharacterFolder(_key, _folder)
 
 			array_push(_char.scene_mode_defs, {
 				name   : variable_struct_exists(_mode_val, "name")   ? _mode_val.name   : "Mode",
+				genders   : variable_struct_exists(_mode_val, "genders")   ? _mode_val.genders   : "mf",
 				prefix : variable_struct_exists(_mode_val, "prefix") ? _mode_val.prefix : "mode",
 				phases : variable_struct_exists(_mode_val, "phases") ? real(_mode_val.phases) : 5,
 				icon   : variable_struct_exists(_mode_val, "icon")   ? _mode_val.icon   : ""
@@ -72,8 +73,8 @@ function LoadCharacterFolder(_key, _folder)
 	// The old system always had Oral and Sex, so default to those.
 	if(array_length(_char.scene_mode_defs) == 0)
 	{
-		array_push(_char.scene_mode_defs, { name : "Oral", prefix : "oral", phases : 5, icon : "" });
-		array_push(_char.scene_mode_defs, { name : "Sex",  prefix : "sex",  phases : 5, icon : "" });
+		array_push(_char.scene_mode_defs, { name : "Oral", genders : "mf", prefix : "oral", phases : 5, icon : "" });
+		array_push(_char.scene_mode_defs, { name : "Sex",  genders : "mf", prefix : "sex",  phases : 5, icon : "" });
 	}
 
 	return _char;

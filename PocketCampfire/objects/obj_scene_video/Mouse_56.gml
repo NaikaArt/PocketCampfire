@@ -2,6 +2,7 @@
 
 if(fading || finished || video_close_pending || video_open_pending || global.game_state == GAME_STATE.LOCKED) { return; }
 
+// if a menu button was selected
 if(selected_menubutton != -1)
 {
 	switch(selected_menubutton)
@@ -25,6 +26,7 @@ if(selected_menubutton != -1)
 	return;
 }
 
+// If no button was pushed and we're on phase 4
 if(selected_button == -1) 
 {
 	if(current_phase == 4) 
@@ -36,6 +38,7 @@ if(selected_button == -1)
 	return; 
 }
 
+//
 if(selected_button < mode_button_count)
 {
     var _target_mode_index = -1;
