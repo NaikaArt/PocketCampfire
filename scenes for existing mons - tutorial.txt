@@ -4,6 +4,7 @@ Open the file and find the section that says, "[[Scene Modes:]]".
 
 Paste this
 [mode]
+[genders]
 [name]
 [prefix]
 [phases]
