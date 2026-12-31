@@ -23,7 +23,9 @@ if(mon == noone || mon == -1)
 	// Nullish coalesce operator picks the first mon in the list if there's no Cinderace (the default)
 	mon_character = GetCharacterByKey("cinderace") ?? global.characters[0];
 	mon_species = mon_character.key;
-	mon_gender = GENDERS.M;
+	if (CanBeGender(mon_species, GENDERS.M)) {mon_gender = GENDERS.M}
+	else if (CanBeGender(mon_species, GENDERS.F)) {mon_gender = GENDERS.F}
+	else {mon_gender = GENDERS.F}
 }
 else
 {

@@ -10,9 +10,24 @@ function scr_get_genders(species)
 function CanBeGender(species, gender)
 {
 	var _genders = scr_get_genders(species);
-	for (i=0; i < string_length(_genders); i++)
+	var _str_gender = "";
+	if (!is_string(gender))
 	{
-		if (_genders[i] = gender) return true;
+		switch gender
+		{
+			case GENDERS.M:
+				_str_gender = "m";
+				break;
+			case GENDERS.F:
+				_str_gender = "f";
+				break;
+			case GENDERS.N:
+				_str_gender = "n";
+				break;
+		}
 	}
+	else {_str_gender = gender}
+			
+	if (string_pos(_str_gender, _genders) > 0) {return true};
 	return false;
 }

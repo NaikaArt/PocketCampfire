@@ -19,7 +19,7 @@ Jirachi
 [end berries]
 
 [gender]
-mf
+f
 
 [rarity]
 25

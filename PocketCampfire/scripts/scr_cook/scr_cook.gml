@@ -147,8 +147,10 @@ function scr_cook(_ingredients)
 		// Swap gender if needed
 		if(_swap_genders)
 		{
+			// Check for if the gender swapping is valid. If invalid, do nothing
 			var _new_gender = _map[? "gender"] == GENDERS.M ? GENDERS.F : GENDERS.M;
-			_map[? "gender"] = _new_gender;
+			if (CanBeGender(_map[? "species"], _new_gender)) {_map[? "gender"] = _new_gender};
+			
 		}
 		
 		// Store all unique mons for later
@@ -190,8 +192,10 @@ function scr_cook(_ingredients)
 		// Try again on duplicate, scales with how many mon already obtained
 		var _retries = 1 + floor(ds_list_size(global.ds_mon) / 2.5);
 		var _found_duplicate = true;
+		var _gender_valid = false;
 		var _species = global.characters[0].key;
 		var _gender = GENDERS.M;
+		
 		
 		randomize();
 		
@@ -204,11 +208,28 @@ function scr_cook(_ingredients)
 
 			// TEMPORARY - Shift forces Mew
 			if(_force_mew) { _species = "mew"; }
-				
 			_gender = random_range(0, _male + _female) > _male ? GENDERS.F : GENDERS.M;
+			
+			_gender_valid = false;
+			
+			// Check if the gender is valid. If not, swap the gender.
+			if (CanBeGender(_species, _gender)){
+				_gender_valid = true
+			}
+			else {
+				_gender = (_gender = GENDERS.M) ? GENDERS.F : GENDERS.M;
+				
+				/*Check again. If still invalid, for now it will simply not
+				  allow this mon to be made */
+				if (CanBeGender(_species, _gender)){
+				_gender_valid = true
+				}
+			}
+				
 			
 			// Check if this combination exists anywhere in the existing mons
 			_found_duplicate = false;
+
 			for(var _i = 0; _i < array_length(_existing_mons); _i++)
 			{
 				// MODDED: SameSpecies, because a species can be a number or a string
@@ -221,7 +242,7 @@ function scr_cook(_ingredients)
 			_retries--;
 		}
 		
-		if(!_found_duplicate) 
+		if(!_found_duplicate && _gender_valid) 
 		{ 
 			// Create the selected mon
 			scr_create_mon(_species, _gender);

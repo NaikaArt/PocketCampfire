@@ -46,7 +46,8 @@ enum ITEM
 enum GENDERS
 {
 	M				= 0,
-	F				= 1
+	F				= 1,
+	N				= 2
 }
 
 //Create the mon list

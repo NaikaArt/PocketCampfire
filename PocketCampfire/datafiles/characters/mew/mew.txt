@@ -20,7 +20,7 @@ oran
 [end berries]
 
 [gender]
-mf
+f
 
 [rarity]
 25
@@ -33,9 +33,6 @@ mew\Camp.png
 [male]
 
 [female]
-
-[nongendered]
-
 [spr interact new]
 mew\female\spr_new.png
 [spr interact new happy]
@@ -83,6 +80,7 @@ mew\female\spr_intimate_high.png
 [spr play max 2]
 mew\female\spr_intimate_high_2.png
 
+[nongendered]
 
 [[Localisation:]]
 
