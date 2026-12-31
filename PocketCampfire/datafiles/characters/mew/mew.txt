@@ -1,0 +1,262 @@
+[[Variables:]]
+
+[name]
+Mew
+
+[mon height]
+0.12
+
+[mon scale]
+0.93
+
+[bg height]
+0
+
+[menu offset]
+10
+
+[berries]
+oran
+[end berries]
+
+[gender]
+mf
+
+[rarity]
+25
+
+[[Sprites:]]
+
+[spr camp]
+mew\Camp.png
+
+[male]
+
+[female]
+
+[nongendered]
+
+[spr interact new]
+mew\female\spr_new.png
+[spr interact new happy]
+mew\female\spr_new_happy.png
+[spr interact new angry]
+mew\female\spr_new_angry.png
+[spr interact]
+mew\female\spr_neutral.png
+[spr interact x cover]
+mew\female\spr_low_x.png
+[spr interact x]
+mew\female\spr_neutral_x.png
+[spr interact happy]
+mew\female\spr_neutral_happy.png
+[spr interact happy x cover]
+mew\female\spr_low_happy_x.png
+[spr interact happy x]
+mew\female\spr_neutral_happy_x.png
+[spr interact angry]
+mew\female\spr_neutral_angry.png
+[spr showoff]
+mew\female\spr_showoff_low.png
+[spr showoff x]
+mew\female\spr_showoff_low_x.png
+[spr play 1]
+mew\female\spr_intimate.png
+[spr play 2]
+mew\female\spr_intimate_2.png
+[spr interact max]
+mew\female\spr_high.png
+[spr interact max x]
+mew\female\spr_high_x.png
+[spr interact max happy]
+mew\female\spr_high_happy.png
+[spr interact max happy x]
+mew\female\spr_high_happy_x.png
+[spr interact max angry]
+mew\female\spr_high_angry.png
+[spr showoff max]
+mew\female\spr_showoff.png
+[spr showoff max x]
+mew\female\spr_showoff_x.png
+[spr play max 1]
+mew\female\spr_intimate_high.png
+[spr play max 2]
+mew\female\spr_intimate_high_2.png
+
+
+[[Localisation:]]
+
+
+[txt chat new]
+I make myself an easy target for pranks by acting aloof around it. I heard some giggling, which I think is a good sign!
+FAIL I watched HIM_HER_L, trying to come up with what to say. I must've stared too long, because NAME teleported away!
+[end txt chat new]
+
+[txt chat low]
+I ask if NAME wants to play a game, and HE_SHE_L agrees! We play with a frisbee I brought. NAME, it turns out, HE_SHE_L is really good!
+I sit down on a stump to rest, unaware NAME had placed a pinecone there! I rub my rear end, but I smile at the snickers in the trees! HE_SHE_L got me good!
+[end txt chat low]
+
+[txt chat medium]
+I challenge NAME to a game of tag. HE_SHE_L tags me quickly, then speeds off! \nI run out of breath chasing HIM_HER_L down, all while HE_SHE_L giggles at my being out of shape!
+I take a nap under a tree, only to wake up from playful giggling by NAME. When I look in the mirror, I see silly drawings on my face!
+[end txt chat medium]
+
+[txt chat high]
+To my surprise, NAME challenges me to a game of tag. I let NAME get away from me, then sneak up behind HIM_HER_L when they least expect it. NAME is startled, but soon we're laughing at how much fun it was!
+I get the idea to stage a prank with NAME on the other mons. NAME helps me set a berry trap near camp. Once a few 'mons walk up for a bite, we jump out and scare them! NAME and I laugh at our childish prank.
+[end txt chat high]
+
+[txt chat max]
+To my surprise, NAME challenges me to a game of tag. I let NAME get away from me, then sneak up behind HIM_HER_L when they least expect it. NAME is startled, but soon we're laughing at how much fun it was!
+I get the idea to stage a prank with NAME on the other mons. NAME helps me set a berry trap near camp. Once a few 'mons walk up for a bite, we jump out and scare them! NAME and I laugh at our childish prank.
+[end txt chat max]
+
+
+[txt examine new]
+This is my first time seeing a SPECIES! It seems easily startled. I better not blow this opportunity!
+NAME doesn't like it if I stare at HIM_HER_L too much. HE_SHE_L teleports away if HE_SHE_L feels threatened, but they haven't left yet, so is that a good sign?
+I'm shocked to see a SPECIES here, right in front of me! No one has ever mated with one before, so this could be the first ever experience! I can't wait!
+[end txt examine new]
+
+[txt examine low]
+NAME acts playfully around me and the other mons, either trying to prank them or play. Hopefully, I can get HIM_HER_L to play with me too!
+NAME is still a bit shy around me. If I get too close, HE_SHE_L will teleport away.
+I'm shocked to see a SPECIES here, right in front of me! No one has ever mated with one before, so this could be the first ever experience! I can't wait!
+[end txt examine low]
+
+[txt examine medium]
+NAME has become very comfortable around me, even letting me pet HIM_HER_L! I'm excited to see how much further we can go.
+I think NAME is almost ready to see me as their mate. While HIS_HER_L teasing is mostly playful, I haven't ignored NAME's subtle advances!
+[end txt examine medium]
+
+[txt examine high]
+I can't believe I’m about to become mates with a SPECIES! I might be the first human to ever do such a thing, I can tell NAME thinks it's special too!
+NAME has been teasing me constantly in the best possible way! HE_SHE_L is so comfortable around me now that HE_SHE_L sees me as a mate!
+NAME and I have completely fallen in love! I can't wait to have some REAL fun with NAME... I’m ready for some playful sex!
+[end txt examine high]
+
+[txt examine max]
+I can't believe I actually became mates with a SPECIES! I might be the first human to ever do such a thing, I can tell NAME thinks it's special too!
+NAME has been teasing me constantly in the best possible way! HE_SHE_L is so comfortable around me now that HE_SHE_L sees me as a mate!
+NAME and I have completely fallen in love! I can't wait to have some REAL fun with NAME... the playful sex has been amazing!
+[end txt examine max]
+
+
+[txt pet new]
+Very cautiously, I reach my hand out for NAME to examine. After examining it, I was surprised when NAME flew underneath and rubbed her head with my hand!
+[end txt pet new]
+
+[txt pet low]
+NAME seemed tired, so I invited HIM_HER_L to rest on my lap. HE_SHE_L quickly fell asleep, and seemed happy with the pet I gave HIM_HER_L!
+[end txt pet low]
+
+[txt pet medium]
+Feeling a bit mischievous, I launched a tickle attack on NAME! HE_SHE_L melted like butter, caught in a giggle fit under my magic fingers!
+[end txt pet medium]
+
+[txt pet high]
+NAME snuck up behind me and launched a tickle fight! I tried to resist, but soon we were on the ground caught in uncontrollable laughter!
+[end txt pet high]
+
+[txt pet max]
+NAME snuck up behind me and launched a tickle fight! I tried to resist, but soon we were on the ground caught in uncontrollable laughter!
+[end txt pet max]
+
+
+[txt showoff low]
+I ask NAME to do some tricks in midair, and NAME obliges! HE_SHE_L stops in midair with HIM_HER_L butt facing me, and I get a view of HIM_HER_L privates!
+[end txt showoff low]
+
+[txt showoff medium]
+NAME is in a teasing mood, so I ask NAME if HE_SHE_L can tease me a bit with HIS_HER_L cute rear. Surprisingly, HE_SHE_L couldn't resist! 
+[end txt showoff medium]
+
+[txt showoff medium x]
+I could tell that NAME was feeling pent up, so I asked NAME if HE_SHE_L wanted to show me something. NAME blushed and gave me a face full of goodies!
+[end txt showoff medium x]
+
+[txt showoff high]
+I held NAME's hips in midair, stroking gently before I ask to see HIS_HER_L body. HE_SHE_L blushes, and turns around. The heat radiating from HIM_HER_L made me hard instantly..
+[end txt showoff high]
+
+[txt showoff max]
+NAME flew right up to me without asking and shoved HIS_HER_L crotch right in my face! It took all my willpower not to eat HIM_HER_L out right there!
+[end txt showoff max]
+
+
+[txt intimate high]
+[male]
+With all the teasing NAME has been getting into, it's about time I teased him myself. I catch NAME and lie him on the ground before I start tickling him.| As NAME struggles to hold back laugher, I start tickling his dick and butthole. NAME blushes as he hardens between my fingers. NAME pants as I tease him relentlessly.| When NAME can't take any more, he releases all over himself! He tries to catch his breath in between the laughter. Clearly, both of us won this tickle fight...
+[female]
+With all the teasing NAME has been getting into, it's about time I teased her myself. I catch NAME and lie her on the ground before I start tickling her.| As NAME struggles to hold back laugher, I start tickling her pussy and butthole. NAME blushes as I tickle her insides with my fingers. NAME pants as I tease her relentlessly.| When NAME can't take any more, she releases all over herself! She tries to catch her breath in between the laughter. Clearly, both of us won this tickle fight...
+[end txt intimate high]
+ 
+[txt intimate max]
+[male]
+With all the teasing NAME has been getting into, it's about time I teased him myself. I catch NAME and lie him on the ground before I start tickling him.| As NAME struggles to hold back laughter, I start tickling his dick and butthole. NAME blushes as he hardens between my fingers. NAME pants as I tease him relentlessly.| When NAME can't take any more, he releases all over himself! He tries to catch his breath in between the laughter. Clearly, both of us won this tickle fight...
+Without any warning, NAME teleports me somewhere private before shoving his cock right in my face! I help him out by sucking on his shaft/| After a minute, he teleports my clothes off and invites me by wiggling his butt! I obliged by giving his cute butt a pounding. I use my hands to rub his cock at the same time.| Soon, we both reach our limits, and we spray all over each other. We rest for a minute, simply holding each other with our juices everywhere before he teleports me back to camp, clothes and all!
+[female]
+With all the teasing NAME has been getting into, it's about time I teased her myself. I catch NAME and lie her on the ground before I start tickling her.| As NAME struggles to hold back laughter, I start tickling her pussy and butthole. NAME blushes as I tickle her insides with my fingers. NAME pants as I tease her relentlessly.| When NAME can't take any more, she releases all over herself! She tries to catch her breath in between the laughter. Clearly, both of us won this tickle fight...
+Without any warning, NAME teleports me somewhere private before shoving her pussy right in my face! I help her out by sucking on her clit.| After a minute, she teleports my clothes off and invites me by wiggling her butt! I obliged by giving her cute butt a pounding. I use my hands to rub her pussy at the same time.| Soon, we both reach our limits, and we spray all over each other! We rest for a minute, simply holding each other with our juices everywhere before he teleports me back to camp, clothes and all!
+[nongendered]
+
+[end txt intimate max]
+
+
+
+[txt scene start high]
+NAME is blushing furiously as I take HIM_HER_L into the tent for HIS_HER_L first time. I ease HIM_HER_L into it by combing HIS_HER_L tail gently before I put HIM_HER_L in front of me...
+[male]
+NAME keeps circling me playfully, so much so that it's hard to calm him down! To fix this, I pepper him with kisses and gently stroke his cock to get him in the mood..
+[female]
+NAME keeps circling me playfully, so much so that it's hard to calm her down! To fix this, I pepper her with kisses and gently rub her pussy to get her in the mood..
+[end txt scene start high]
+
+[txt scene start max]
+NAME was already in the tent waiting for me, swimming circles around me! Once HE_SHE_L sees me, NAME swoops in for a kiss before giving me attention...
+[male]
+NAME was just ready for some love. As soon as I went inside the tent, NAME immediately teleported me nude before going straight to town on me...
+[female]
+NAME was just ready for some love. As soon as I went inside the tent, NAME immediately teleported me nude before going straight to town on me...
+[end txt scene start max]
+
+[txt scene end a high]
+Ah, haah... what an experience! As for the first ever human to mate with a SPECIES, I can confirm that it was just as hot and sexy as I'd imagined!
+Oh man... I can't believe how amazing it was to mate with a SPECIES! All the playful teasing kept me going so hard, I was ready to blow with emotion! 
+[end txt scene end a high]
+
+[txt scene end a max]
+H-haah... Sweet Arceus... I'll never get tired of pounding a SPECIES. NAME is just the perfect size for me, and that tail squeezed every last drop out of me...
+[male]
+G-grahh, gahh... I'm gonna need a breather after that. NAME's little dick and his mouth-watering figure are just so hot, I could keep going all day...
+[female]
+G-grahh, gahh... I'm gonna need a breather after that. NAME's little pussy and her mouth-watering figure are just so hot, I could keep going all day...
+[nongendered]
+[end txt scene end a max]
+
+[txt scene end b high]
+We spend some time in afterglow intimacy, staring into each other's eyes. NAME is so exhausted that HE_SHE_L falls asleep in my arms... Eventually I carry the sweet thing back outside...
+NAME still had such a silly smile on HIS_HER_L face, all from the emotions and hormones we triggered. After a loving smooch, I carry HIM_HER_L back outside...
+[end txt scene end b high]
+
+[txt scene end b max]
+NAME gives me a playful look, signaling another round. I grab HIM_HER_L and slam HI_M_HER_L back down on my dick, being the good little cumsleeve HE_SHE_L is. I don't stop 'till HIS_HER_L inside are painted white...
+[male]
+NAME is still so hard, I just have to return the favor. I rub one out for him, making him shoot his spunk out all over himself. Eventually we clean up our mess and head outside...
+[female]
+NAME is still so horny, I just have to return the favor. I suck on her clit until she squirts in my mouth in a total orgasm. Eventually we clean up our mess and head outside...
+[nongendered]
+
+[end txt scene end b max]
+
+[[Sounds:]]
+
+[cry]
+mew\snd_mew_default.ogg
+[cry happy]
+mew\snd_mew_happy.ogg
+[cry x]
+mew\snd_mew_aroused.ogg
+[cry sad]
+mew\snd_mew_sad.ogg

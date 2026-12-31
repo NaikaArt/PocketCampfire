@@ -1,0 +1,467 @@
+[[Variables:]]
+
+[name]
+Jirachi
+
+[mon height]
+0.12
+
+[mon scale]
+0.93
+
+[bg height]
+0
+
+[menu offset]
+10
+
+[berries]
+[end berries]
+
+[gender]
+mf
+
+[rarity]
+25
+
+[[Sprites:]]
+
+[spr camp]
+jirachi\Camp.png
+
+[male]
+[spr interact new]
+jirachi\female\spr_new.png
+[spr interact new happy]
+jirachi\female\spr_new_happy.png
+[spr interact new angry]
+jirachi\female\spr_new_angry.png
+[spr interact]
+jirachi\female\spr_neutral.png
+[spr interact x cover]
+jirachi\female\spr_low_x.png
+[spr interact x]
+jirachi\female\spr_neutral_x.png
+[spr interact happy]
+jirachi\female\spr_neutral_happy.png
+[spr interact happy x cover]
+jirachi\female\spr_low_happy_x.png
+[spr interact happy x]
+jirachi\female\spr_neutral_happy_x.png
+[spr interact angry]
+jirachi\female\spr_neutral_angry.png
+[spr showoff]
+jirachi\female\spr_showoff_low.png
+[spr showoff x]
+jirachi\female\spr_showoff_low_x.png
+[spr play 1]
+jirachi\female\spr_intimate.png
+[spr play 2]
+jirachi\female\spr_intimate_2.png
+[spr interact max]
+jirachi\female\spr_high.png
+[spr interact max x]
+jirachi\female\spr_high_x.png
+[spr interact max happy]
+jirachi\female\spr_high_happy.png
+[spr interact max happy x]
+jirachi\female\spr_high_happy_x.png
+[spr interact max angry]
+jirachi\female\spr_high_angry.png
+[spr showoff max]
+jirachi\female\spr_showoff.png
+[spr showoff max x]
+jirachi\female\spr_showoff_x.png
+[spr play max 1]
+jirachi\female\spr_intimate_high.png
+[spr play max 2]
+jirachi\female\spr_intimate_high_2.png
+
+
+[female]
+[spr interact new]
+jirachi\female\spr_new.png
+[spr interact new happy]
+jirachi\female\spr_new_happy.png
+[spr interact new angry]
+jirachi\female\spr_new_angry.png
+[spr interact]
+jirachi\female\spr_neutral.png
+[spr interact x cover]
+jirachi\female\spr_low_x.png
+[spr interact x]
+jirachi\female\spr_neutral_x.png
+[spr interact happy]
+jirachi\female\spr_neutral_happy.png
+[spr interact happy x cover]
+jirachi\female\spr_low_happy_x.png
+[spr interact happy x]
+jirachi\female\spr_neutral_happy_x.png
+[spr interact angry]
+jirachi\female\spr_neutral_angry.png
+[spr showoff]
+jirachi\female\spr_showoff_low.png
+[spr showoff x]
+jirachi\female\spr_showoff_low_x.png
+[spr play 1]
+jirachi\female\spr_intimate.png
+[spr play 2]
+jirachi\female\spr_intimate_2.png
+[spr interact max]
+jirachi\female\spr_high.png
+[spr interact max x]
+jirachi\female\spr_high_x.png
+[spr interact max happy]
+jirachi\female\spr_high_happy.png
+[spr interact max happy x]
+jirachi\female\spr_high_happy_x.png
+[spr interact max angry]
+jirachi\female\spr_high_angry.png
+[spr showoff max]
+jirachi\female\spr_showoff.png
+[spr showoff max x]
+jirachi\female\spr_showoff_x.png
+[spr play max 1]
+jirachi\female\spr_intimate_high.png
+[spr play max 2]
+jirachi\female\spr_intimate_high_2.png
+[nongendered]
+
+[spr interact new]
+jirachi\female\spr_new.png
+[spr interact new happy]
+jirachi\female\spr_new_happy.png
+[spr interact new angry]
+jirachi\female\spr_new_angry.png
+[spr interact]
+jirachi\female\spr_neutral.png
+[spr interact x cover]
+jirachi\female\spr_low_x.png
+[spr interact x]
+jirachi\female\spr_neutral_x.png
+[spr interact happy]
+jirachi\female\spr_neutral_happy.png
+[spr interact happy x cover]
+jirachi\female\spr_low_happy_x.png
+[spr interact happy x]
+jirachi\female\spr_neutral_happy_x.png
+[spr interact angry]
+jirachi\female\spr_neutral_angry.png
+[spr showoff]
+jirachi\female\spr_showoff_low.png
+[spr showoff x]
+jirachi\female\spr_showoff_low_x.png
+[spr play 1]
+jirachi\female\spr_intimate.png
+[spr play 2]
+jirachi\female\spr_intimate_2.png
+[spr interact max]
+jirachi\female\spr_high.png
+[spr interact max x]
+jirachi\female\spr_high_x.png
+[spr interact max happy]
+jirachi\female\spr_high_happy.png
+[spr interact max happy x]
+jirachi\female\spr_high_happy_x.png
+[spr interact max angry]
+jirachi\female\spr_high_angry.png
+[spr showoff max]
+jirachi\female\spr_showoff.png
+[spr showoff max x]
+jirachi\female\spr_showoff_x.png
+[spr play max 1]
+jirachi\female\spr_intimate_high.png
+[spr play max 2]
+jirachi\female\spr_intimate_high_2.png
+
+[disable generic text]
+
+[[Localisation:]]
+
+
+
+[txt chat new]
+NAME seems pretty drowsy, so I talk softly to encourage HIM_HER_L to wake up. NAME seems willing to try!
+FAIL I tried to wake up NAME, but as soon as I got close, HE_SHE_L rolled over and went back to sleep!
+[end txt chat new]
+
+
+[txt chat low]
+NAME is still a bit sleepy, but HE_SHE_L didn't mind some company as we chatted!
+I was surprised to hear NAME speak telepathically to me! NAME was happy to have someone to talk to for a bit! 
+[end txt chat low]
+
+[txt chat low x]
+NAME was happy to talk to me, but something was obviously distracting HIM_HER_L! And I think I know what it is...
+NAME whispered telepathically to me! HE_SHE kept getting distracted by whatever they were trying to cover up...
+[end txt chat low x]
+
+[txt chat medium]
+NAME is now mostly awake, but will chat anytime. NAME doesn't have much to talk about, but at least it makes HIM_HER_L happy!
+After chatting with NAME, HE_SHE_L wants me to make a wish! I wonder what I'll wish for?
+[end txt chat medium]
+
+[txt chat medium x]
+NAME telepathically spoke with me in a hushed whisper. I'm surprised by how intimate HE_SHE_L sounded, and it turned me on a bit!
+NAME wanted to confess something to me, but kept getting distracted! Judging by HIS_HER_L body language, it must've been pretty arousing to discuss!
+[end txt chat medium x]
+
+[txt chat high]
+I had a long-distance conversation with NAME, thanks to NAME's psychic abilities. NAME is very chatty after having been asleep for a thousand years!
+I made my wish to NAME. I wished that NAME could stay with me as my mate! NAME blushed, but was happy to grant my wish!
+[end txt chat high]
+
+[txt chat high x]
+NAME confessed something to me, that HE_SHE_L is a somniphile! HE_SHE_L even said I should do things to HIM_HER_L whenever HE_SHE_L's asleep! I'm so excited...
+NAME gave me a peck on the cheek before psychically whispering how much HE_SHE_L wanted me at that moment! It was super cute and sexy...
+[end txt chat high x]
+
+[txt chat max]
+I had a long-distance conversation with NAME, thanks to NAME's psychic abilities. NAME is very chatty having been asleep for a thousand years!
+I made my wish to NAME. I wished that NAME could stay with me as my mate! NAME blushed, but was happy to grant my wish!
+[end txt chat max]
+
+[txt chat max x]
+NAME describes to me HIS_HER_L experience when HE_SHE_L lets others use HIM_HER_L while sleeping. Apparently, NAME gets amazing dreams and wakes up super happy!
+I whisper sweet nothings to NAME, which made HIM_HER_L very horny! I love that we can make each other happy like this now that we're mates!
+[end txt chat max x]
+
+[txt examine new]
+NAME can't keep HIS_HER_L eyes open, having recently awoken from HIS_HER_L thousand year sleep. Perhaps I can give HIM_HER_L a reason to stay awake?
+I have the feeling NAME wants something from me, but every time I ask what, HE_SHE_L floats away. Maybe with time, NAME will tell me?
+SPECIES wake up every thousand years to grant wishes for 7 days, which makes me one lucky guy! If I want to mate with HIM_HER_L, I better move quickly...
+[end txt examine new]
+
+[txt examine low]
+NAME still seems kind of sleepy, but that means HE_SHE_L likes to take naps in my lap sometimes! HE_SHE is very light...
+NAME can speak telepathically, which is pretty neat! I have the feeling HE_SHE_L might be able to read minds too. NAME always seems to drift away when I have dirty thoughts...
+SPECIES wake up every thousand years to grant wishes for 7 days, which makes me one lucky guy! If I want to mate with HIM_HER_L, I better move quickly...
+[end txt examine low]
+
+[txt examine low x]
+NAME is acting unusual lately, and I can't help but notice NAME trying to hide their junk. Maybe I can convince HIM_HER_L to let me take a peek?
+NAME perked up and started blushing the last time HE_SHE_L saw me. I think NAME is developing feelings for me, and I'm having an effect on HIM_HER_L!
+Jirachi is blushing and breathing hard, but HE_SHE_L's still acting like normal... weird. Maybe HE_SHE_L is too sleepy to treat HIS_HER_L arousal?
+
+
+[male]
+Man, I really want to get a good look at NAME's stiffy, but he seems hesitant to let me see. Maybe he will if I asked nicely?
+[female]
+Man, I really want to get a good look at NAME's glow, but she seems hesitant to let me see. Maybe she will if I asked nicely?
+[nongendered]
+[end txt examine low x]
+
+[txt examine medium]
+NAME is somewhat awake, which means HE_SHE_L has become comfortable around me. NAME seems to perk up whenever HE_SHE_L spots me!
+NAME has allowed me a wish to grant! I only have 1 chance, so I better make it good. I think I know what I'm wishing for...
+[end txt examine medium]
+
+[txt examine medium x]
+NAME has become less shy about HIS_HER_L arousal around camp. HE_SHE isn't hiding it anymore, which is an excellent sign!
+NAME trusts me enough to let me see them, even if they're horny! I think it's time I start taking better care of their arousal…
+NAME perks up when I’m around, and follows me as if they want help from me. I bet it has to do with that heat between HIS_HER_L legs…
+[male]
+Ooh, I'm so ready to take care of NAME's tiny cock. He isn't trying to ignore it anymore. I think he wants me to help out too!
+[female]
+Ooh, I'm so ready to take care of NAME's tiny pussy. She isn't trying to ignore it anymore. I think she wants me to help out too!
+[end txt examine medium x]
+
+[txt examine high]
+NAME loves talking to me, even if HE_SHE_L's asleep! It means that NAME really trusts me, even letting me tease HIS_HER_L body while HE_SHE_L's sleeping!
+I'm so happy that I wished for NAME and I to stay together forever! We love each other's company. My wish will always be written on her tag till the end of time!
+I've really fallen in love with NAME, I love the adorable way HE_SHE_L sleeps in my lap! I'm ready to take HIM_HER_L to my tent to sleep together for real...
+[end txt examine high]
+
+[txt examine high x]
+When NAME gets horny like this, HE_SHE_L likes to fall asleep in my lap just to let me touch HIM_HER_L. HE_SHE'll even egg me on with more intimate touches too...
+NAME is showing me the tag I wrote with a really suggestive expression. I think I know what HE_SHE_L wants, and I'm so ready for it!
+[male]
+Augh! The sight of NAME's dripping erection is unbearable! I need to seal the deal and get him in my tent, now!
+[female]
+Augh! The sight of NAME's dripping pussy is unbearable! I need to seal the deal and get her in my tent, now!
+[end txt examine high x]
+
+[txt examine max]
+NAME loves talking to me, even if HE_SHE_L's asleep! It means that NAME really trusts me, even letting me tease HIS_HER_L body while HE_SHE_L's sleeping!
+I'm so happy that I wished for NAME and I to stay together forever! We love each other's company. My wish will always be written on her tag till the end of time!
+I've really fallen in love with NAME! I love the way HE_SHE_L sleeps on my lap! I can't wait for the next time to take HIM_HER_L to my tent to sleep together...
+[end txt examine max]
+
+[txt examine max x]
+NAME is ready for me to drag HIM_HER_L away and let me pound HIS_HER_L cute hole again! Can't say I blame HIM_HER_L for being impatient…
+I’ve seen NAME toss and turn in their sleep with such lewd expressions! Even asleep, NAME is such a sex addict…
+[group]
+3
+NAME is quite the somniphille, sleeping out in the open, drawing other Mons near and letting them ravage HIM_HER_L in HIS_HER_L sleep! NAME must dream the best dreams ever... 
+[male]
+NAME really wants me to help cure his boner. I catch NAME rubbing against me and other mons, trying to get some release! I really should give it to him...
+[female]
+NAME really wants me to help cure her honeypot. I catch NAME rubbing against me and other mons, trying to get some release! I really should give it to her...
+[end txt examine max x]
+
+[txt pet new]
+NAME still seems tired after wandering into my camp. When I see HIM_HER_L resting off to the side, I couldn't help but give HIM_HER_L a pet. After a nap, it seemed more awake!
+FAIL I tried to reach my hand out to NAME, but HE_SHE_L got cranky and tried to go back to sleep! Guess I was too much of a bother...
+[end txt pet new]
+
+[txt pet low]
+NAME seemed a bit stiff after sleeping for such a long time! I gently massaged HIS_HER_L tiny body and work out some deep knots. HE_SHE seemed to perk up afterwards!
+[end txt pet low]
+
+[txt pet low x]
+NAME was a bit antsy asking for physical touch at first! After some petting, NAME suddenly darted away, blushing, covering their junk!
+[end txt pet low x]
+
+[txt pet medium]
+NAME floated over to me and fell asleep right in my lap! I heard a voice from HIM_HER_L ask me to pet HIM_HER_L while HE_SHE_L slept. I hear cute noises as HE_SHE_L cuddles me!  
+[end txt pet medium]
+
+[txt pet medium x]
+NAME shyly sat in my lap for some affection, which I gladly gave HIM_HER_L! NAME made cute noises, and when HE_SHE_L left, I noticed a small puddle on my pants...
+[end txt pet medium x]
+
+[txt pet high]
+NAME didn't even ask me to pet her, HE_SHE_L just plopped in my lap and took a nap! I gave HIM_HER_L another petting session, but I have a feeling HE_SHE_L was only pretending to sleep the whole time!
+[end txt pet high]
+
+[txt pet high x]
+[male]
+NAME wanted some physical affection, but didn't bother hiding his erection. When I pet NAME all over, he looked ready to burst with anticipation!
+[female]
+NAME wanted some physical affection, but didn't bother hiding her damp pussy. When I pet NAME all over, she looked ready to burst with anticipation!
+[end txt pet high x]
+
+[txt pet max]
+NAME didn't even ask me to pet her, HE_SHE_L just plopped in my lap and took a nap! I gave HIM_HER_L another petting session, but I have a feeling HE_SHE_L was only pretending to sleep the whole time!
+[end txt pet max]
+
+[txt pet max x]
+[male]
+NAME wanted some physical affection, but didn't bother hiding his erection. When I pet NAME all over, he looked ready to burst with anticipation!
+[female]
+NAME wanted some physical affection, but didn't bother hiding her damp pussy. When I pet NAME all over, she looked ready to burst with anticipation!
+[end txt pet max x]
+
+[txt showoff low]
+I called out for NAME, but HE_SHE_L was so tired, HE_SHE_L flew right over me! I got a really good look at HIS_HER_L genitals, and I noticed NAME blushing when they noticed me!
+[end txt showoff low]
+
+[txt showoff low x]
+NAME seemed much more flustered than usual. I asked NAME to show me what was bothering HIM_HER_L, and NAME shyly showed me HIS_HER_L heat!
+[end txt showoff low x]
+
+[txt showoff medium]
+I tell NAME that I “wished” to see HIS_HER_L cute butt. I felt a bit cheesy, NAME granted my wish all the same and gave me a view of HIS_HER_L special goods!
+[end txt showoff medium]
+
+[txt showoff medium x]
+I could tell something was bothering NAME, so I asked HIM_HER_L to show me what was wrong. NAME blushed as HE_SHE showed me HIS_HER heat, up close and personal!
+[end txt showoff medium x]
+
+[txt showoff high]
+NAME still remembers my wish to see HIS_HER_L sexy body. I asked again, and NAME willfully obliged! HE_SHE even used HIS_HER_L hands to give me a better look at HIS_HER_L desire!
+[end txt showoff high]
+
+[txt showoff high x]
+[male]
+A sweet smell wafted by me, and when I looked, there was NAME presenting his erect cock, right at me! It made me erect too...
+[female]
+A sweet smell wafted by me, and when I looked, there was NAME presenting her wet pussy, right at me! It made me erect too...
+[end txt showoff high x]
+
+[txt showoff max]
+NAME still remembers my wish to see HIS_HER_L sexy body. I asked again, and NAME willfully obliged! HE_SHE_L even used HIS_HER_L hands to give me a better look at HIS_HER_L desire!
+[end txt showoff max]
+
+[txt showoff max x]
+[male]
+A sweet smell wafted by me, and when I looked, there was NAME presenting his erect cock, right at me! It made me erect too...
+[female]
+A sweet smell wafted by me, and when I looked, there was NAME presenting her wet pussy, right at me! It made me erect too...
+[end txt showoff max x]
+
+[txt intimate high]
+[male]
+NAME says he's ready to grant me a wish. Naturally I wished to help him release all that arousal in his cock. He obliged by giving me access to his erection!|I pump his cock, starting slowly at first, only speeding up when he wishes for me to go faster! Soon all I can hear are his cute moans...|When he's finally reached his limit, I wished for him to release all over us! NAME granted my wish exactly by spilling all his love juice between us. Wishes really do come true!
+[female]
+NAME says she's ready to grant me a wish. Naturally I wished to help her release all that arousal in her pussy. She obliged by giving me access to her entrance!|I fingered her pussy, starting slowly at first, only speeding up when she wishes for me to go faster! Soon all I can hear are her cute moans...|When she's finally reached her limit, I wished for her to release all over us! NAME granted my wish exactly by spraying all her love juices between us. Wishes really do come true!
+[end txt intimate high]
+
+[txt intimate high x]
+[male]
+NAME says he's ready to grant me a wish. Naturally I wished to help him release all that arousal in his cock. He obliged by giving me access to his erection!|I pump his cock, starting slowly at first, only speeding up when he wishes for me to go faster! Soon all I can hear are his cute moans...|When he's finally reached his limit, I wished for him to release all over us! NAME granted my wish exactly by spilling all his love juice between us. Wishes really do come true!
+[female]
+NAME says she's ready to grant me a wish. Naturally I wished to help her release all that arousal in her pussy. She obliged by giving me access to her entrance!|I fingered her pussy, starting slowly at first, only speeding up when she wishes for me to go faster! Soon all I can hear are her cute moans...|When she's finally reached her limit, I wished for her to release all over us! NAME granted my wish exactly by spraying all her love juices between us. Wishes really do come true!
+[end txt intimate high x]
+
+[txt intimate max]
+[male]
+NAME says he's ready to grant me a wish. Naturally I wished to help him release all that arousal in his cock. He obliged by giving me access to his erection!|I pump his cock, starting slowly at first, only speeding up when he wishes for me to go faster! Soon all I can hear are his cute moans...|When he's finally reached his limit, I wished for him to come over us! NAME granted my wish exactly by spilling all his love juice between us. Wishes really do come true!
+I was a bit hesitant to ravage NAME while he was sleeping, but he let me know it was a wish he had for me! Naturally I had to make it come true...| I fondled NAME for a bit, making sure he was really sleeping before I made him my cock-sleeve! I carefully enter him, making sure he didn't wake.| NAME moaned sleepily as I pounded his butt. After a long session, I finally coated his butt white and laid him back down. I managed not to wake him, and he looked very blissful!
+[female]
+NAME says she's ready to grant me a wish. Naturally I wished to help her release all that arousal in her pussy. She obliged by giving me access to her entrance!|I fingered her pussy, starting slowly at first, only speeding up when she wishes for me to go faster! Soon all I can hear are her cute moans...|When she's finally reached her limit, I wished for her to come over us! NAME granted my wish exactly by spraying all her love juices between us. Wishes really do come true!
+I was a bit hesitant to ravage NAME while she was sleeping, but she let me know it was a wish she had for me! Naturally I had to make it come true...| I fondled NAME for a bit, making sure she was really sleeping before I made her my cock-sleeve! I carefully enter her, making sure she didn't wake.| NAME moaned sleepily as I pounded her pussy. After a long session, I finally coated her pussy white and laid her back down. I managed not to wake her, and she looked very blissful!
+[end txt intimate max]
+
+[txt intimate max x]
+[male]
+NAME says he's ready to grant me a wish. Naturally I wished to help him release all that arousal in his cock. He obliged by giving me access to his erection!|I pump his cock, starting slowly at first, only speeding up when he wishes for me to go faster! Soon all I can hear are his cute moans...|When he's finally reached his limit, I wished for him to come over us! NAME granted my wish exactly by spilling all his love juice between us. Wishes really do come true!
+I was a bit hesitant to ravage NAME while he was sleeping, but he let me know it was a wish he had for me! Naturally I had to make it come true...| I fondled NAME for a bit, making sure he was really sleeping before I made him my cock-sleeve! I carefully enter him, making sure he didn't wake.| NAME moaned sleepily as I pounded his butt. After a long session, I finally coated his butt white and laid him back down. I managed not to wake him, and he looked very blissful!
+[female]
+NAME says she's ready to grant me a wish. Naturally I wished to help her release all that arousal in her pussy. She obliged by giving me access to her entrance!|I fingered her pussy, starting slowly at first, only speeding up when she wishes for me to go faster! Soon all I can hear are her cute moans...|When she's finally reached her limit, I wished for her to come over us! NAME granted my wish exactly by spraying all her love juices between us. Wishes really do come true!
+I was a bit hesitant to ravage NAME while she was sleeping, but she let me know it was a wish she had for me! Naturally I had to make it come true...| I fondled NAME for a bit, making sure she was really sleeping before I made her my cock-sleeve! I carefully enter her, making sure she didn't wake.| NAME moaned sleepily as I pounded her pussy. After a long session, I finally coated her pussy white and laid her back down. I managed not to wake her, and she looked very blissful!
+[end txt intimate max x]
+
+
+
+[txt scene start high]
+I tell NAME that I wished to finally have our first time. NAME blushes, but goes with me to the tent where I whisper in HIS_HER_L ear and place my cock in HIS_HER_L face...
+[end txt scene start high]
+
+[txt scene start max]
+NAME is ready to grant my wish again. We kiss each other's body before HE_SHE_L makes HIS_HER_L way down to my erection to give it some love...
+[male]
+NAME made a wish for me this time! As soon as we got into our little den, he rubs his cock in my face before giving some attention to mine...
+[female]
+NAME made a wish for me this time! As soon as we got into our little den, she rubs her pussy in my face before giving some attention to my cock...
+[end txt scene start max]
+
+[txt scene end a high]
+Ah, haah... Incredible! I never thought the little thing could take me on like that, but that was like nothing else!
+Hah, a-ah... I'm going to faint from the cute expression on HIS_HER face when I released all that into HIM_HER! I was so surprised to see HIM_HER take it all...
+[end txt scene end a high]
+
+[txt scene end a max]
+H-haah... Sweet Arceus... I'll never get tired of pounding a SPECIES. Even being so tiny, NAME is the perfect size for me... We're both panting like dogs...
+[male]
+G-grahh, gahh... I'm seeing stars after that! And I can't tell if it's our wish or his sexy butt that sent me like that...
+[female]
+G-grahh, gahh... I'm seeing stars after that! And I can't tell if it's our wish or her sexy pussy that sent me like that...
+[nongendered]
+[end txt scene end a max]
+
+[txt scene end b high]
+NAME has already passed out, with the cutest smile on HIS_HER_L face. After cleaning up a bit, I bring her back outside to rest...
+NAME smiled and we telepathically exchanged "I love yous" before we cuddle to regain our strength, after which we exit our little love den... 
+[end txt scene end b high]
+
+[txt scene end b max]
+NAME may have passed out, but I knew the fun didn't stop there. I helped myself by filling HIS_HER_L body again. NAME seemed to be in bliss!
+[male]
+NAME passed out with an erection, but I know him too well to let him keep that, so I do him a favor and make him shoot his nuts out. What a wet dream he had!
+[female]
+NAME passed out still super horny, but I know her too well to let her keep that, so I do her a favor and make her spray her love juice out. What a wet dream she had!
+[nongendered]
+
+[end txt scene end b max]
+
+[[Sounds:]]
+
+[cry]
+jirachi\snd_jirachi_default.ogg
+[cry happy]
+jirachi\snd_jirachi_happy.ogg
+[cry x]
+jirachi\snd_jirachi_aroused.ogg
+[cry sad]
+jirachi\snd_jirachi_sad.ogg
